@@ -12,7 +12,6 @@
  // UE: allow Windows platform types; to avoid naming collisions
  //  this must be undone at the bottom of this file
 #include "Windows/AllowWindowsPlatformTypes.h"
-#include "Windows/prewindowsapi.h"
 
 #include <winsock2.h>
 #include <ws2tcpip.h>
@@ -35,7 +34,6 @@ public:  // functions
 
 // UE: disallow windows platform types
 //  this was enabled at the top of the file
-#include "Windows/PostWindowsApi.h"
 #include "Windows/HideWindowsPlatformTypes.h"
 
 #endif
